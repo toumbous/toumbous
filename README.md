@@ -18,6 +18,16 @@ I particularly enjoy turning ideas into working tools, simplifying complicated p
 - 🎨 **Animation & Interactive Media:** 2D/3D animation, creative coding, and experimental digital experiences
 - 🧪 **Applied Innovation:** Exploring how AI and automation can transform creative and educational workflows
 
+### 🎮 Toumbous Studio
+
+An independent creative project exploring small web games, original 3D assets, interactive experiences and creative-coding tools — with a focus on simplicity, atmosphere and clean interactions.
+
+- **Toumbous Games:** [Zen Bubbles](https://github.com/toumbous/zen-bubbles), a small web game.
+- **Toumbous 3D:** Orbit Studio, an interactive browser-based 3D product configurator prototype with editable Blender and GLB assets.
+- **Toumbous Lab:** Experimental tools and creative coding.
+
+[Explore Toumbous on itch.io](https://toumbous.itch.io/)
+
 ### 💡 My approach
 
 **Build useful things. Automate repetitive work. Experiment creatively.**
